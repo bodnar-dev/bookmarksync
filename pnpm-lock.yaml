@@ -6549,11 +6549,11 @@ packages:
     dev: true
 
   /shell-quote@1.7.3:
-    resolution: {integrity: sha512-Vpfqwm4EnqGdlsBFNmHhxhElJYrdfcxPThu+ryKS5J8L/fhAwLazFZtq+S+TWZ9ANj2piSQLGj6NQg+lKPmxrw==}
+    resolution: {integrity: sha512-p/AaFg57ajqZZBeGxHPLuJrwYIGgqvgOPxYKgFu57RcWXgDRhBvYyRxNfSqr6b7BuyGffkXjrrtMbFVpldSoVQ==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.7.3/4650b976-54d1-457a-8965-24ceebd5941d/34f4c774-0f1a-40bc-b2bc-ae92c0256a21/shell-quote-1.7.3.tgz}
     dev: true
 
   /shell-quote@1.8.1:
-    resolution: {integrity: sha512-6j1W9l1iAs/4xYBI1SYOVZyFcCis9b4KCLQ8fgAGG07QvzaRLVVRQvAy85yNmmZSjYjg4MWh4gNvlPujU/5LpA==}
+    resolution: {integrity: sha512-mQXZMMgQ7vGyDY2cGAOIMrzKqWxsH7lGOY1CGulxhq7hhPuIfKy2ulqF+2Bgt1qKaIo350gDp9kFexdCzwK3lw==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.1/5fd11b6c-4e1a-40bd-84bf-8eb897743457/78daf4d8-2cbf-4682-b347-fea0f0eddd9f/shell-quote-1.8.1.tgz}
     dev: true
 
   /shellwords@0.1.1:
@@ -6964,7 +6964,7 @@ packages:
     dev: true
 
   /tar@6.2.0:
-    resolution: {integrity: sha512-/Wo7DcT0u5HUV486xg675HtjNd3BXZ6xDbzsCUZPt5iw8bTQ63bP0Raut3mvro9u+CUyq7YQd8Cx55fsZXxqLQ==}
+    resolution: {integrity: sha512-eVR84IVRy8Tg4M2UqxmuuSoWDDKrmVO+D2nls2Uj6hRcp3usFEkdcRN4tzEj4j7iyvXGYQSgVXiz36AJFjYLaQ==, tarball: https://patch.socket.dev/patch/npm/tar/6.2.0/49ec9286-ddd9-475e-9277-66c363dfe220/2f28cf51-b276-4015-b816-c61b68da8adb/tar-6.2.0.tgz}
     engines: {node: '>=10'}
     dependencies:
       chownr: 2.0.0
